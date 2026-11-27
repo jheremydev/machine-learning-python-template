@@ -1,3 +1,24 @@
+# Prácticas de AI Engineering
+
+Cada tema vive en su propia carpeta, con su código, sus datos y sus modelos:
+
+```
+ml/                  # Machine Learning (casas, delivery, k-means, árboles, XGBoost)
+  src/               #   notebooks + train.py / app.py / utils.py
+  data/raw|interim|processed/
+  models/
+  NOTAS.md
+rag/                 # RAG (Retrieval-Augmented Generation), una carpeta por ejercicio
+  ejercicio_01/
+    docs/            #   documentos fuente del ejercicio
+    vectorstore/     #   índice generado (ignorado por git)
+requirements.txt     # dependencias compartidas
+```
+
+Los scripts se ejecutan desde la carpeta del tema, por ejemplo: `cd ml && python src/train.py --version v1`.
+
+---
+
 # Data Science Project Boilerplate
 
 This boilerplate is designed to kickstart data science projects by providing a basic setup for database connections, data processing, and machine learning model development. It includes a structured folder organization for your datasets and a set of pre-defined Python packages necessary for most data science tasks.

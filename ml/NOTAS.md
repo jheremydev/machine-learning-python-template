@@ -3,6 +3,7 @@
 Pregunta: **¿Va a llegar tarde el pedido?** · Script: `src/train.py` · Modelo: `models/modelo_tarde_v1.joblib` + `.json`
 
 ```bash
+cd ml
 python src/train.py --version v1                 # entrena, mide, guarda
 python src/train.py --version v2 --min-f1 0.68   # exigir otro F1 mínimo
 ```
