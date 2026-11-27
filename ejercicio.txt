@@ -1,0 +1,1 @@
+agrupación = ¿qué zonas aparecen si agrupo las casas por latitud y longitud?

@@ -1,0 +1,57 @@
+{
+  "version": "v1",
+  "fecha_entrenamiento": "2026-11-25T18:21:34",
+  "pregunta": "¿Va a llegar tarde el pedido? (1 = sí, 0 = no)",
+  "modelo": "XGBClassifier dentro de una Pipeline (imputar + escalar + one-hot)",
+  "archivo_modelo": "modelo_tarde_v1.joblib",
+  "datos": {
+    "archivo": "data/raw/delivery_50000.csv",
+    "sha256_16": "d1cc0d434acf38d1",
+    "filas_limpias": 46867,
+    "pct_tarde": 0.255
+  },
+  "metricas_prueba": {
+    "f1": 0.705,
+    "roc_auc": 0.9072,
+    "precision": 0.6607,
+    "recall": 0.7558
+  },
+  "linea_base_f1": 0.249,
+  "f1_minimo_exigido": 0.65,
+  "hiperparametros": {
+    "n_estimators": 297,
+    "learning_rate": 0.034934962585119265,
+    "max_depth": 5,
+    "min_child_weight": 2,
+    "subsample": 0.9265727492877536,
+    "colsample_bytree": 0.8641081743059298,
+    "scale_pos_weight": 1.9970611061113828
+  },
+  "columnas_categoricas": [
+    "zona",
+    "tipo_comida",
+    "metodo_pago",
+    "clima",
+    "vehiculo"
+  ],
+  "columnas_numericas": [
+    "distancia_km",
+    "cantidad_items",
+    "importe",
+    "cliente_nuevo",
+    "pedidos_previos",
+    "temperatura",
+    "repartidores_disponibles",
+    "pedidos_activos_zona",
+    "tiempo_preparacion_estimado",
+    "tiempo_prometido_min",
+    "hora",
+    "dia_semana"
+  ],
+  "versiones": {
+    "python": "3.14.7",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "pandas": "3.1.1"
+  }
+}
